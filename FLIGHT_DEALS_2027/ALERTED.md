@@ -33,3 +33,4 @@
 - 2026-11-10 | Cape Verde | LIS-BVC | 2027-01-23–2027-02-04 | easyJet | 87 EUR (total ~254, ≤300, positioning BCN-LIS ~87) | GF
 - 2026-11-10 | Cape Verde | OPO-VXE | 2027-01-27–2027-02-06 | easyJet | 81 EUR (total ~310; було 120/324) | GF
 - 2026-11-10 | падіння | Cape Verde A 102→81 (−21%) OPO-VXE | GF
+- 2026-12-01 | Cape Verde | LIS-BVC | 2027-04-08–2027-04-22 | easyJet | 147 EUR (total ~301, positioning BCN-LIS ~74; було 169/342) | GF

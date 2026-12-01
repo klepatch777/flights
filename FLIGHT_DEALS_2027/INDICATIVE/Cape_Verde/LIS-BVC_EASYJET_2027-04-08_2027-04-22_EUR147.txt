@@ -1,0 +1,22 @@
+STATUS: INDICATIVE_GF VISA_CHECK_REQUIRED
+Country: Cape Verde
+Destination city: Boa Vista (BVC)
+Return city: Boa Vista (BVC)
+Outbound: 2027-04-08
+Return: 2027-04-22
+Trip length: 14 днів
+Date window: B (16.04.2027)
+Outbound route: LIS-BVC (easyJet, прямий)
+Inbound route: BVC-LIS (за GF, туди-назад; зворотний рейс окремо не перевірено)
+Stopover: немає
+Airline(s): easyJet
+Ticket structure: окремі квитки: BCN<->LIS туди-назад (TAP/easyJet ~74, дати 07–23.04 за GF) + LIS-BVC туди-назад easyJet EUR147
+Cabin baggage included: ні для великого cabin bag (консервативна доплата +80 EUR; малу сумку безкоштовно)
+Airfare incl. cabin bag EUR: 147 + 80 = 227
+Positioning from Barcelona: BCN<->LIS туди-назад ~74 EUR (GF, 2027-04-07/23; виліт напередодні)
+TOTAL_FROM_BCN: ~301 EUR
+Transit/visa risk: прямий рейс, пересадок у США/Британії/Канаді немає. Віза/EASE для громадян України — VISA_CHECK_REQUIRED.
+Source URL: Google Flights via tools/gflights.py + https://www.google.com/travel/flights?q=Flights%20from%20LIS%20to%20BVC%20on%202027-04-08%20through%202027-04-22
+Found at (UTC): 2026-12-01
+Price history: 2026-12-01 EUR147 (раніше B: LIS-BVC 179, LIS-VXE 169)
+Notes: Нова найнижча ціна вікна B для Кабо-Верде (−22 EUR до 169). Ночівля в LIS напередодні (виліт BCN-LIS 07.04) не враховано. Перевірити ціну cabin bag на easyjet.com.

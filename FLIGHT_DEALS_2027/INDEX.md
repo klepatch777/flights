@@ -1,6 +1,6 @@
 # FLIGHT DEALS 2027 — INDEX
 
-Останній запуск: 2026-11-30 (UTC, GF; 7 країн: Cape Verde, South Africa, Mauritius, Colombia, Panama, Mexico, Argentina)
+Останній запуск: 2026-12-01 (UTC, GF; 7 країн: Cape Verde, South Africa, Mauritius, Colombia, Panama, Mexico, Argentina)
 
 Window | Country | Route | Dates | Days | Airline | Airfare EUR | Total from BCN EUR | Status | Found UTC | File
 
@@ -14,6 +14,7 @@ Window | Country | Route | Dates | Days | Airline | Airfare EUR | Total from BCN
 | A | Cape Verde | LIS-BVC (easyJet), positioning BCN-LIS ~87 | 2027-01-23 – 2027-02-04 | 12 | easyJet | 87 (+~80 cabin bag) | ~254 | INDICATIVE_GF VISA_CHECK | 2026-11-10 | INDICATIVE/Cape_Verde/LIS-BVC_EASYJET_2027-01-23_2027-02-04_EUR87.txt |
 
 ## DEALS 301–400
+| B | Cape Verde | LIS-BVC (easyJet), positioning BCN-LIS ~74 | 2027-04-08 – 2027-04-22 | 14 | easyJet | 147 (+~80 cabin bag) | ~301 | INDICATIVE_GF VISA_CHECK | 2026-12-01 | INDICATIVE/Cape_Verde/LIS-BVC_EASYJET_2027-04-08_2027-04-22_EUR147.txt |
 | B | Cape Verde | LIS-BVC (easyJet) | 2027-04-06 – 2027-04-20 | 14 | easyJet | 179 (+~80 cabin bag) | ~336 | INDICATIVE_GF VISA_CHECK | 2026-10-18 | INDICATIVE/Cape_Verde/LIS-BVC_EASYJET_2027-04-06_2027-04-20_EUR179.txt |
 | B | Cape Verde | LIS-SID + BVC-LIS (open-jaw, easyJet) | 2027-04-13 – 2027-04-24 | 11 | easyJet | 194 (+~80 cabin bag) | ~361 | INDICATIVE_GF VISA_CHECK | 2026-10-18 | (без окремого файлу; GF_RUNS/2026-10-18.csv) |
 | A | Cape Verde | LIS-SID + BVC-LIS (open-jaw, easyJet) | 2027-01-21 – 2027-02-04 | 14 | easyJet | 118 (+~80 cabin bag) | ~345 | INDICATIVE_GF VISA_CHECK | 2026-10-17 | INDICATIVE/Cape_Verde/LIS-SID-BVC_OJ_2027-01-21_2027-02-04_EUR118.txt |
@@ -92,3 +93,5 @@ Destination | Format | Dates | Out time | Back time | Airline | TOTAL EUR | Stat
 | Sweden | Сб–Пн | 2026-11-28 – 2026-11-30 | ? | ? | KLM (via AMS) | ~152 | TIME_UNVERIFIED | 2026-10-29 | WEEKENDS/Sweden/BCN-ARN_KLM_2026-11-28_2026-11-30_EUR152.txt |
 Denmark/Sweden (старе): найдешевше за запит — ARN KLM ~191 (28–30.11, з пересадками); CPH запити зазнали збою; до порогу 120 далеко.
 2026-11-27 (найкраще, без змін щодо порогу): ВИХІДНІ (лише квиток, час рейсів не перевірено → TIME_UNVERIFIED): PMI Vueling 32 (13–15.03, 22–24.01.2027), MAH Vueling 42 (12–14.03.2027), CPH Vueling 111 (05–07.03.2027), ARN LOT 139 (16–18.01.2027). З cabin bag понад пороги.
+
+2026-12-01 (найкраще, GF): CV A LIS-BVC 94 / B LIS-BVC 147 (OJ LIS-SID>BVC A 155 / SID>VXE B 169); MRU A CDG Etihad 745 / B Kenya 725; ПАР A MAD-JNB 588 / B BCN-JNB 555; Колумбія/Панама A MAD-PTY 779 / B MAD-PTY 663; Мексика A MAD-MEX 606 / B BCN-MEX 605; Аргентина A MAD-EZE 928 / B BCN-EZE 914. ВИХІДНІ (лише квиток, TIME_UNVERIFIED): PMI 36, MAH 47, CPH 164, ARN 147.
