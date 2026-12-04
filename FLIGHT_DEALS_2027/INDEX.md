@@ -1,6 +1,6 @@
 # FLIGHT DEALS 2027 — INDEX
 
-Останній запуск: 2026-12-02 (UTC, GF; 7 країн: Cape Verde, South Africa, Mauritius, Colombia, Panama, Mexico, Argentina)
+Останній запуск: 2026-12-04 (UTC, GF; 7 країн: Cape Verde, South Africa, Mauritius, Colombia, Panama, Mexico, Argentina)
 
 Window | Country | Route | Dates | Days | Airline | Airfare EUR | Total from BCN EUR | Status | Found UTC | File
 
@@ -95,3 +95,5 @@ Denmark/Sweden (старе): найдешевше за запит — ARN KLM ~1
 2026-11-27 (найкраще, без змін щодо порогу): ВИХІДНІ (лише квиток, час рейсів не перевірено → TIME_UNVERIFIED): PMI Vueling 32 (13–15.03, 22–24.01.2027), MAH Vueling 42 (12–14.03.2027), CPH Vueling 111 (05–07.03.2027), ARN LOT 139 (16–18.01.2027). З cabin bag понад пороги.
 
 2026-12-01 (найкраще, GF): CV A LIS-BVC 94 / B LIS-BVC 147 (OJ LIS-SID>BVC A 155 / SID>VXE B 169); MRU A CDG Etihad 745 / B Kenya 725; ПАР A MAD-JNB 588 / B BCN-JNB 555; Колумбія/Панама A MAD-PTY 779 / B MAD-PTY 663; Мексика A MAD-MEX 606 / B BCN-MEX 605; Аргентина A MAD-EZE 928 / B BCN-EZE 914. ВИХІДНІ (лише квиток, TIME_UNVERIFIED): PMI 36, MAH 47, CPH 164, ARN 147.
+
+2026-12-04 (найкраще, GF): CV A LIS-VXE 124 / B LIS-VXE 148; MRU A CDG Etihad 748 / B Kenya 719; ПАР A MAD-JNB 610 / B MAD-JNB 609; Колумбія/Панама A BCN-PTY Avianca 722 / B MAD-PTY 639; Мексика A BCN-MEX 608 / B BCN-MEX 606; Аргентина A BCN-EZE 1008 / B BCN-EZE 914. ВИХІДНІ (лише квиток, TIME_UNVERIFIED): PMI Vueling 37 (19–21.02), MAH Vueling 58, CPH 166, ARN KLM 161.
