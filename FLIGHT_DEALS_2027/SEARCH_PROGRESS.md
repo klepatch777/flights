@@ -499,3 +499,11 @@ Positioning BCN-LIS A: від 105 (Air Europa), Vueling 114 → CV A 112 + cabin
 Веб (5 WebSearch, 0 сторінок — менше мінімуму): error fares немає; Air France Paris–MRU 364 (27.03–10.04.2027, не підтверджено в GF; GF дає 700+; поза вікном B) і 564 (07.01–10.02); TAP Brussels–SID 99 (16–23.05, поза вікном); Air Europa MAD-PTY/ПАР без нових знижок; акцій Vueling/Ryanair на CPH/ARN/PMI/MAH не знайдено.
 price_trends.py показує Mauritius як «MU» у тижневому звіті (косметика).
 Не перевірено: зворотні рейси, OFF_WINDOW, positioning (збій), via LIS.
+
+## 2026-12-08 (запуск 55, агент, GF; 7 країн; вівторок; скорочений запуск)
+Скрипт gflights: 15 команд, 1135 рядків у GF_RUNS/2026-12-08.csv; FAIL лише кілька (ARN вихідні — PARSE). Команди: CV LIS A/B (step 2); MRU CDG/ORY A/B; ПАР BCN/MAD→JNB,CPT A/B; BCN/MAD→BOG,PTY, CUN,MEX, EZE A/B (step 3); OJ CV LIS,BCN→SID>BVC,VXE,RAI A/B; ВИХІДНІ BCN→PMI,MAH,CPH,ARN (16 вихідних 18.12–08.02, обидва формати). Не запускались: via IST/LIS, positioning, OFF_WINDOW, AMS/FRA, BCN/MAD/OPO→CV, BCN→MRU, зворотні рейси. WebSearch 3, сторінок 0 (менше мінімуму).
+Найнижче (A / B): Cape Verde LIS-RAI easyJet 108 / LIS-VXE 148 (OJ LIS→SID>RAI 177 A / SID>VXE 158 B); Маврикій CDG-MRU Etihad+Air Seychelles 749 / Kenya 742; ПАР MAD-JNB Etihad 611 / BCN-JNB Air Europa 598; Колумбія/Панама MAD-PTY Avianca 738 / 582; Мексика MAD-MEX Air France 620 / BCN-MEX 626; Аргентина MAD-EZE 1024 / BCN-EZE 923.
+Нових ≤ порогу немає (CV A 108+~80+~87 ≈ 275 > відомих 254; B 148 ≈ 302 — без змін). Падіння ≥15%: немає. ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
+ВИХІДНІ (лише квиток): PMI Ryanair 36 (18–20.12); MAH Vueling 58 (29–31.01.2027); CPH KLM 166 (22–24.01, пересадка AMS; Vueling 228 18–20.12); ARN LOT 148 (16–18.01, пересадка WAW). З cabin bag PMI/MAH >80, CPH/ARN >120; час рейсів скрипт не показує → TIME_UNVERIFIED, листів немає. Перевірено: 18.12–08.02.2027; наступний блок: 12.02–12.03.2027.
+Веб: error fares немає; Air Mauritius Paris–MRU від 957–984 (продаж до 14.01), агрегатори 615–729 з пересадками (не підтверджено); Ryanair BCN-CPH від 24,99 в один бік (грудень, не підтверджено для вихідних); акцій на Менорку не знайдено.
+Не перевірено: зворотні рейси, час рейсів вихідних, OFF_WINDOW, positioning, via IST/LIS.
