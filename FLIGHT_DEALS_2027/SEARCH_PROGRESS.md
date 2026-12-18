@@ -579,3 +579,10 @@ price_trends.py показує Mauritius як «MU» у тижневому зв�
 Віза Маврикій: за VisaMap та ін. українці — безвізово до 90 днів (потрібні зворотний квиток, форма Mauritius All-In-One Travel Form; за одним джерелом — сертифікат жовтої гарячки; перевірити в офіційних джерелах).
 Веб: error fares немає (secretflying — старі); Corsair Paris–MRU Trip.com/Opodo ≈391 (10.01, не підтверджено у GF); Air Mauritius з CDG від 956 (лют.) / 996 (кві.); Ethiopian JNB/CPT travel-dealz від 501 з 10 країн (Цюріх), Madrid GF 487–615; easyJet LIS–SID від ~£83 за напрямок (січ.–трав. 2027); Ryanair BCN–CPH від 29,99 (січ.) в один бік, BCN–ARN ~$83 туди-назад; Vueling BCN–MAH від 14. 
 Проблеми: tools/gflights.py ≈80% FAIL (Google throttling), довгі зависання на CPH/ARN.
+
+## 2026-12-18 (запуск 65, агент; п'ятниця; збій — gflights повністю заблоковано Google)
+Скрипт gflights: ≈ 0 ok / 7 fail (CV LIS→SID,RAI A: NoneType ×6 + тест BCN→PMI з --delay 6 після паузи 2+ хв: PARSE IndexError). Повторні спроби не допомогли; щоб не марнувати час, повний запуск не робився. GF_RUNS/2026-12-18.csv не створено (немає рядків). Не запускались: усі туди-назад, open-jaw, via IST/LIS, positioning, OFF_WINDOW, ВИХІДНІ.
+Веб (4 WebSearch, 0 сторінок — менше мінімуму): TAP LIS–Praia 09–15.01.2027 від 248 (6 днів, поза вікном A), LIS–SID 285, LIS–VXE 285–290, FAO–SID 304 (не вікно); error fares немає (secretflying LatAm €152 — старий); Paris–MRU: Air France від 564 (07.01–10.02, не підтверджено), PartirOu 677–719, Emirates 731 (11–18.01), Kenya від 681; Vueling BCN–MAH 08.01.2027 від 20 в один бік, акцій Ryanair на PMI/MAH/CPH/ARN на січень–лютий не знайдено.
+Нових ≤ порогу (підтверджених) немає. Падіння цін: не перевірялось (немає даних). ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
+ВИХІДНІ: не перевірялись; наступний блок: CPH/ARN 08.01–15.02.2027, PMI/MAH 14.05–.
+Проблеми: tools/gflights.py — 100% FAIL (Google throttling/блокування) у цьому запуску; потрібно перевірити, чи не змінився формат відповіді Google Flights.
