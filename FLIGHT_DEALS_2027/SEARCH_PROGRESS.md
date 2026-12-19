@@ -586,3 +586,11 @@ price_trends.py показує Mauritius як «MU» у тижневому зв�
 Нових ≤ порогу (підтверджених) немає. Падіння цін: не перевірялось (немає даних). ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
 ВИХІДНІ: не перевірялись; наступний блок: CPH/ARN 08.01–15.02.2027, PMI/MAH 14.05–.
 Проблеми: tools/gflights.py — 100% FAIL (Google throttling/блокування) у цьому запуску; потрібно перевірити, чи не змінився формат відповіді Google Flights.
+
+## 2026-12-19 (запуск 66, агент, GF; 7 країн; субота; скорочений запуск — gflights знову працює, але повільний)
+Скрипт gflights: 849 рядків у GF_RUNS/2026-12-19.csv; ≈ 300 ok / ≈ 40 fail (MRU B — зависання/NoneType, 0 результатів; OJ CV A 0/8 FAIL; OJ CV B 23 ok/9 fail). Команди: CV LIS A/B; MRU CDG/ORY A; ПАР BCN/MAD A/B; BCN/MAD→BOG,PTY A/B; CUN,MEX A/B; EZE A/B; OJ CV LIS,BCN→SID>BVC,VXE,RAI B; ВИХІДНІ PMI/MAH (січ. 08–25) і CPH/ARN (29.01–08.02). Не запускались: via IST/LIS, positioning, OFF_WINDOW, AMS/FRA, open-jaw Колумбії, BCN/MAD/OPO→CV. WebSearch 2, сторінок 0 (менше мінімуму).
+Найнижче (A / B): Cape Verde LIS-RAI easyJet 92 / LIS-VXE easyJet 126 (OJ LIS→SID>VXE B 136); Маврикій CDG-MRU Kenya 726 / немає даних; ПАР BCN-JNB Air Europa 598 / MAD-JNB Etihad 609; Колумбія/Панама BCN-PTY Air Europa 721 / MAD-PTY Avianca 640; Мексика MAD-MEX Air France 621 / BCN-MEX SWISS+Lufthansa 627; Аргентина MAD-EZE Air Europa+Turkish 1025 / MAD-EZE Avianca 922.
+Нових ≤ порогу немає (CV A 92+~80+~87 ≈ 259 > відомих 254; B OJ 136+~80+~74 ≈ 290 vs відомих 301 — менше ніж на 20). Падіння ≥15%: немає. ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
+ВИХІДНІ (лише квиток): PMI Ryanair 36 (08–10.01 і 22–24.01.2027), Vueling 42; CPH/ARN 06–08.02: ARN Air France 177, CPH SWISS 193 (>120). Час рейсів скрипт не показує → TIME_UNVERIFIED, листів немає. Наступний блок: CPH/ARN 08.01–29.01 і PMI/MAH 12.04–10.05.
+Веб: error fares немає; Panama Avianca 425 (exprimeviajes, не підтверджено у GF, GF мін. 640); Paris–MRU агрегатори 617–744, Air France 987, Air Mauritius 956.
+Не перевірено: зворотні рейси, час рейсів вихідних, OFF_WINDOW, positioning.
