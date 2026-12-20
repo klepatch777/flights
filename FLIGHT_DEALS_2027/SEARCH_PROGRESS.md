@@ -594,3 +594,11 @@ price_trends.py показує Mauritius як «MU» у тижневому зв�
 ВИХІДНІ (лише квиток): PMI Ryanair 36 (08–10.01 і 22–24.01.2027), Vueling 42; CPH/ARN 06–08.02: ARN Air France 177, CPH SWISS 193 (>120). Час рейсів скрипт не показує → TIME_UNVERIFIED, листів немає. Наступний блок: CPH/ARN 08.01–29.01 і PMI/MAH 12.04–10.05.
 Веб: error fares немає; Panama Avianca 425 (exprimeviajes, не підтверджено у GF, GF мін. 640); Paris–MRU агрегатори 617–744, Air France 987, Air Mauritius 956.
 Не перевірено: зворотні рейси, час рейсів вихідних, OFF_WINDOW, positioning.
+
+## 2026-12-20 (запуск 67, агент; неділя; майже не вдалось — gflights ≈90% FAIL (NoneType/PARSE), Google throttling)
+Скрипт gflights: ≈ 35 ok / ≈ 250 fail; у GF_RUNS/2026-12-20.csv лише ≈ 35 рядків. Успішні: CV LIS A (6 ok) / B (13 ok, --delay 6), BCN→BOG A (5 ok), BCN→PTY B (1 ok), EZE A (1 ok). Повністю FAIL: MRU A, ПАР A/B, Мексика A/B, BOG/PTY B (майже), Аргентина. Не запускались: open-jaw, via IST/LIS, positioning, OFF_WINDOW, ВИХІДНІ. WebSearch 6, сторінок 0 (менше мінімуму).
+Найнижче (часткові дані): Cape Verde A LIS-SID TAP 317 (мало даних) / B LIS-BVC easyJet 139, LIS-SID easyJet 150; BCN-BOG A Air Europa+LATAM 889; решта — немає даних.
+Нових ≤ порогу немає (CV B 139+~80+~74 ≈ 293 vs відомих 301 — менше ніж на 20). Падіння ≥15%: немає. ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
+Веб: error fares немає (secretflying LatAm €152 — старий); BCN–São Vicente 169 (13–29.01, blog, 47 днів тому, не підтверджено), Corsair Paris–MRU 388–391 (Trip.com/eDreams, не підтверджено у GF); Ethiopian JNB/CPT від 501 (travel-dealz); Chollometro MAD–PTY 467 (лют.–черв.), Vueling BCN–PMI від 18 (13.01.2027); Vueling BCN–MAH призупинено до 19.03.2027.
+ВИХІДНІ: не перевірялись; наступний блок: CPH/ARN 08.01–29.01, PMI/MAH 12.04–10.05.
+Проблеми: tools/gflights.py ≈90% FAIL — Google throttling триває кілька днів.
