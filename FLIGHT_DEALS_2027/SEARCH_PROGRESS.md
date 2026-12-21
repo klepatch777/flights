@@ -602,3 +602,9 @@ price_trends.py показує Mauritius як «MU» у тижневому зв�
 Веб: error fares немає (secretflying LatAm €152 — старий); BCN–São Vicente 169 (13–29.01, blog, 47 днів тому, не підтверджено), Corsair Paris–MRU 388–391 (Trip.com/eDreams, не підтверджено у GF); Ethiopian JNB/CPT від 501 (travel-dealz); Chollometro MAD–PTY 467 (лют.–черв.), Vueling BCN–PMI від 18 (13.01.2027); Vueling BCN–MAH призупинено до 19.03.2027.
 ВИХІДНІ: не перевірялись; наступний блок: CPH/ARN 08.01–29.01, PMI/MAH 12.04–10.05.
 Проблеми: tools/gflights.py ≈90% FAIL — Google throttling триває кілька днів.
+
+## 2026-12-21 (запуск 68, агент, GF; 7 країн; понеділок; дуже скорочений запуск — Google throttling ≈50% FAIL)
+Скрипт gflights: 42 рядки у GF_RUNS/2026-12-21.csv; ≈ 22 ok / ≈ 29 fail (CV LIS A 7 ok/23 fail, MRU A, MAD→JNB,PTY,MEX B 1 ok). Команди: CV LIS→SID,RAI A; CDG/ORY→MRU A; LIS→SID,RAI,VXE B; MAD→JNB,PTY,MEX B. Не запускались: open-jaw, via IST/LIS, positioning, OFF_WINDOW, ВИХІДНІ, веб-пошук (WebSearch 0, сторінок 0 — менше мінімуму).
+Найнижче: CV A LIS-SID easyJet 248 (частково) / B LIS-SID easyJet 131, LIS-VXE 134; Маврикій A CDG-MRU Condor 710; решта — немає нових даних (див. WEEKLY.md за тижневими мінімумами).
+Нових ≤ порогу немає (CV B 131+~80+~74 ≈ 285 vs відомих 301 — менше ніж на 20). Падіння ≥15%: немає. ALERT.md не змінювався, лист не надсилався. Тижневий звіт: WEEKLY.md оновлено.
+Проблеми: tools/gflights.py — тривалий throttling Google (NoneType/PARSE). ВИХІДНІ не перевірялись; наступний блок: CPH/ARN 08.01–29.01, PMI/MAH 12.04–10.05.
