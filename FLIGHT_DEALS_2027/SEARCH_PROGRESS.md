@@ -615,3 +615,10 @@ price_trends.py показує Mauritius як «MU» у тижневому зв�
 Нових ≤ порогу немає (CV A 95+~80+~87 ≈ 262 > відомих 254; B 136+~80+~74 ≈ 290 vs відомих 301 — менше ніж на 20). Падіння ≥15%: немає. ALERT.md не змінювався, лист не надсилався. Тижневий звіт: не понеділок.
 ВИХІДНІ (лише квиток): MAH Vueling 51 (29–31.01.2027); CPH Air France 167 (22–24.01); ARN Air France 188 (13–15.02); PMI — немає даних. З cabin bag > порогів; час рейсів скрипт не показує → TIME_UNVERIFIED, листів немає. Перевірено вікенди 01.01–21.02.2027; наступний блок: PMI повторити, далі 12.04–10.05.
 Веб: error fares немає; Corsair Paris–MRU 389–395 в один бік (10.01.2027, comparators; Google 870 туди-назад 9–22.01), не підтверджено у GF (мін. 698); TAP LIS–SID 17–22.01.2027 від ~276 USD (6 днів, поза вікном); Chollometro MAD–PTY 467 (лют.–черв.), MAD–Буенос-Айрес 560 (червень) — не підтверджено у GF; Ryanair PMI–ARN 23,99 в один бік, CPH–MAH 60 (10.01).
+
+## 2026-12-23 (запуск 70, агент; середа; майже збій — Google throttling/429/PARSE)
+Скрипт gflights: ≈ 23 ok / ≈ 65 fail (CV LIS B 14 ok; BOG/PTY/JNB B (BCN/MAD) частково 6 рядків JNB; CV A LIS 0 ok/таймаут; MRU CDG/ORY A 0/10; MEX/EZE A 0). У GF_RUNS/2026-12-23.csv — 22 рядки. Не запускались: open-jaw, via IST/LIS, positioning, OFF_WINDOW, ВИХІДНІ, тижневий звіт (не понеділок). WebSearch 3, сторінок 0 (менше мінімуму).
+Найнижче: CV B LIS-SID easyJet 138 (07–21.04), LIS-VXE easyJet 222 (11 днів); ПАР B MAD-JNB Etihad 609; решта — немає даних.
+Нових ≤ порогу немає (CV B 138+~80+~74 ≈ 292 vs відомих 301 — менше ніж на 20). Падіння ≥15%: не перевірялось (мало даних). ALERT.md не змінювався, лист не надсилався.
+Веб: error fares немає (secretflying LatAm €152 — старий); Air Europa BCN-PTY від 742 (16.03–08.04.2027), BCN-EZE 1086; TAP Spain→SID від 440; Corsair Paris–MRU акцій не знайдено.
+Проблеми: tools/gflights.py ≈ 75% FAIL (429 + NoneType/PARSE) — throttling триває.
