@@ -1,6 +1,6 @@
 # FLIGHT DEALS 2027 — INDEX
 
-Останній запуск: 2026-12-23 (UTC, GF; майже повний збій через throttling; 7 країн)
+Останній запуск: 2026-12-25 (UTC, GF; скорочений через throttling; 7 країн)
 
 Window | Country | Route | Dates | Days | Airline | Airfare EUR | Total from BCN EUR | Status | Found UTC | File
 
